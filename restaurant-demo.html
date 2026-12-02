@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malabar Spice Kitchen | Demo by Yuva Core</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #fffaf5;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* Header & Navigation */
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #f59e0b;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: #f59e0b;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: #e5e7eb;
+        }
+        .btn {
+            background-color: #f59e0b;
+            color: #111;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        /* Menu Section */
+        .section {
+            padding: 60px 8%;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #1f2937;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .menu-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-left: 4px solid #f59e0b;
+        }
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        .price {
+            color: #d97706;
+        }
+
+        /* Contact & Location */
+        .contact-box {
+            background-color: #1f2937;
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .contact-box p {
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+        footer span {
+            color: #f59e0b;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Malabar Spice Kitchen</div>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact & Timing</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Authentic Kerala & Arabian Flavours</h1>
+        <p>Fresh ingredients, traditional recipes, and warm hospitality in Kottayam.</p>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+    </section>
+
+    <section id="menu" class="section">
+        <h2 class="section-title">Signature Dishes</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-header">
+                    <span>Malabar Chicken Dum Biriyani</span>
+                    <span class="price">₹180</span>
+                </div>
+                <p>Aromatic jeerakasala rice cooked with tender chicken, roasted cashews, and traditional spices.</p>
+            </div>
+            <div class="menu-card">
+                <div class="menu-header">
+                    <span>Kerala Porotta & Beef Roast</span>
+                    <span class="price">₹210</span>
+                </div>
+                <p>Two flaky layered porottas served with slow-roasted spicy Kerala beef.</p>
+            </div>
+            <div class="menu-card">
+                <div class="menu-header">
+                    <span>Al Faham Mandi (Quarter)</span>
+                    <span class="price">₹220</span>
+                </div>
+                <p>Charcoal-grilled spiced chicken served over fragrant mandi rice with mayonnaise and tomato salsa.</p>
+            </div>
+            <div class="menu-card">
+                <div class="menu-header">
+                    <span>Karimeen Pollichathu</span>
+                    <span class="price">₹350</span>
+                </div>
+                <p>Pearl spot fish marinated in rich masala, wrapped in banana leaf, and pan-grilled.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="contact-box">
+            <h2>Visit Us or Order Now</h2>
+            <p><strong>Location:</strong> Baker Junction, Kottayam, Kerala</p>
+            <p><strong>Opening Hours:</strong> 11:30 AM – 11:00 PM (All Days)</p>
+            <p><strong>Phone / WhatsApp:</strong> +91 98765 43210</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Malabar Spice Kitchen. All Rights Reserved.</p>
+        <p>Website Designed & Developed by <span>Yuva Core Tech Solutions</span></p>
+    </footer>
+
+</body>
+</html>

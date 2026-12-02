@@ -4,17 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Yuva Core Tech Solution | Innovate, Build, Grow</title>
-<meta name="description" content="Yuva Core Tech Solution provides web development, software, IT support, networking and digital technology solutions.">
-
+<title>Yuva Core Tech Solutions | IT Services</title>
+ 
+<meta name="description" content="Yuva Core Tech Solutions - Professional IT services, website development, software development, hardware support">
 <style>
 :root {
-    --navy: #030b1b;
-    --navy-light: #081a34;
-    --card: #0b1d39;
-    --blue: #00aaff;
-    --cyan: #00d9ff;
-    --silver: #d8e4f2;
+    --navy: #071426;
+    --navy-light: #0d2038;
+    --blue: #00cfff;
+    --silver: #cbd5e1;
     --white: #ffffff;
 }
 
@@ -43,152 +41,89 @@ a {
 
 .container {
     width: 90%;
-    max-width: 1200px;
+    max-width: 1150px;
     margin: auto;
 }
 
-/* LOGO */
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.brand-symbol {
-    font-size: 42px;
-    font-weight: 900;
-    font-style: italic;
-    color: var(--cyan);
-    text-shadow: 0 0 15px rgba(0,170,255,.5);
-    letter-spacing: -5px;
-}
-
-.brand-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.05;
-}
-
-.brand-name {
-    font-size: 24px;
-    font-weight: 900;
-    letter-spacing: -1px;
-}
-
-.brand-name span {
-    color: var(--blue);
-}
-
-.brand-sub {
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 4px;
-    color: var(--silver);
-    margin-top: 5px;
-}
-
-.brand-tagline {
-    font-size: 10px;
-    color: var(--silver);
-    font-style: italic;
-    letter-spacing: 1px;
-    margin-top: 5px;
-}
-
-/* HEADER */
+/* NAVIGATION */
 
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(3,11,27,.96);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid rgba(0,170,255,.35);
+    background: rgba(7, 20, 38, 0.96);
+    border-bottom: 1px solid rgba(0,207,255,0.2);
+    backdrop-filter: blur(12px);
 }
 
 .navbar {
-    min-height: 88px;
+    min-height: 78px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: var(--blue);
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 30px;
     list-style: none;
 }
 
 .nav-links a {
     color: var(--silver);
-    font-size: 15px;
-    font-weight: 600;
-    transition: .3s;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: var(--cyan);
-}
-
-.nav-cta {
-    background: linear-gradient(90deg,var(--blue),var(--cyan));
-    color: var(--navy) !important;
-    padding: 11px 23px;
-    border-radius: 30px;
-    font-weight: 800 !important;
+    color: var(--blue);
 }
 
 .menu-btn {
     display: none;
     background: transparent;
-    color: var(--cyan);
-    border: 1px solid var(--cyan);
-    border-radius: 7px;
+    border: 1px solid var(--blue);
+    color: var(--blue);
     font-size: 25px;
-    width: 43px;
-    height: 42px;
+    width: 42px;
+    height: 40px;
+    border-radius: 6px;
     cursor: pointer;
 }
 
 /* HERO */
 
 .hero {
-    min-height: 640px;
+    min-height: 650px;
     display: flex;
     align-items: center;
+    text-align: center;
     position: relative;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 78% 45%,
-        rgba(0,130,255,.24), transparent 45%),
-        linear-gradient(120deg,#030b1b,#071a36);
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 480px;
-    height: 480px;
-    border: 1px solid rgba(0,170,255,.22);
-    border-radius: 50%;
-    right: 5%;
-    top: 10%;
-    box-shadow:
-        0 0 50px rgba(0,170,255,.12),
-        inset 0 0 60px rgba(0,170,255,.1);
+        radial-gradient(ellipse at 50% 40%,
+        rgba(0,207,255,0.13), transparent 60%);
 }
 
 .hero-content {
-    position: relative;
-    z-index: 2;
-    padding: 100px 0;
-    max-width: 780px;
+    max-width: 850px;
+    margin: auto;
+    padding: 90px 0;
 }
 
-.eyebrow {
-    color: var(--cyan);
+.tagline {
+    color: var(--blue);
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 4px;
@@ -196,151 +131,42 @@ header {
 }
 
 .hero h1 {
-    font-size: clamp(42px,7vw,78px);
-    line-height: 1.06;
-    font-weight: 900;
-    margin-bottom: 10px;
+    font-size: clamp(36px, 6vw, 66px);
+    line-height: 1.15;
+    margin-bottom: 25px;
 }
 
 .hero h1 span {
     color: var(--blue);
-    display: block;
-    font-size: 0.55em;
-    line-height: 1.3;
-}
-
-
-.hero-slogan {
-    color: var(--silver);
-    font-size: clamp(21px,3vw,32px);
-    font-weight: 700;
-    font-style: italic;
-    margin: 20px 0;
 }
 
 .hero p {
     color: var(--silver);
-    max-width: 610px;
+    max-width: 650px;
+    margin: 0 auto 35px;
     font-size: 17px;
-    margin-bottom: 32px;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
 }
 
 .btn {
     display: inline-block;
-    padding: 14px 27px;
-    border-radius: 30px;
-    background: linear-gradient(90deg,var(--blue),var(--cyan));
+    padding: 14px 30px;
+    border-radius: 6px;
+    background: var(--blue);
     color: var(--navy);
     font-weight: 800;
-    transition: .3s;
-    box-shadow: 0 0 20px rgba(0,170,255,.25);
+    transition: 0.3s;
 }
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 0 30px rgba(0,170,255,.5);
+    box-shadow: 0 8px 25px rgba(0,207,255,0.3);
 }
 
 .btn-outline {
     background: transparent;
-    color: var(--white);
+    color: var(--blue);
     border: 1px solid var(--blue);
-    box-shadow: none;
-}
-
-/* HERO VISUAL */
-
-.hero-visual {
-    position: absolute;
-    right: 7%;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 350px;
-    height: 350px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none;
-}
-
-.digital-globe {
-    width: 290px;
-    height: 290px;
-    border-radius: 50%;
-    border: 2px solid rgba(0,210,255,.8);
-    background:
-        radial-gradient(circle at 35% 30%,
-        #35d8ff 0%,#0878d9 20%,#05214b 60%,#020b20 100%);
-    box-shadow:
-        0 0 30px var(--blue),
-        inset 0 0 35px rgba(0,170,255,.6);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: float 5s ease-in-out infinite;
-}
-
-.globe-inner {
-    font-size: 100px;
-    font-weight: 900;
-    color: white;
-    text-shadow: 0 0 25px var(--cyan);
-    font-style: italic;
-}
-
-.orbit {
-    position: absolute;
-    width: 350px;
-    height: 120px;
-    border: 2px solid var(--blue);
-    border-radius: 50%;
-    transform: rotate(-25deg);
-    box-shadow: 0 0 15px var(--blue);
-}
-
-@keyframes float {
-    0%,100% { transform: translateY(0); }
-    50% { transform: translateY(-15px); }
-}
-
-/* SERVICES STRIP */
-
-.service-strip {
-    display: grid;
-    grid-template-columns: repeat(6,1fr);
-    background: #061631;
-    border: 1px solid rgba(0,170,255,.4);
-    border-radius: 18px;
-    margin-top: -1px;
-    position: relative;
-    z-index: 5;
-    padding: 25px 10px;
-}
-
-.strip-item {
-    text-align: center;
-    padding: 10px;
-    border-right: 1px solid rgba(0,170,255,.4);
-    color: var(--silver);
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.strip-item:last-child {
-    border: none;
-}
-
-.strip-icon {
-    font-size: 27px;
-    color: var(--cyan);
-    display: block;
-    margin-bottom: 8px;
+    margin-left: 10px;
 }
 
 /* GENERAL SECTIONS */
@@ -351,16 +177,16 @@ section {
 
 .section-heading {
     text-align: center;
-    margin-bottom: 48px;
+    margin-bottom: 50px;
 }
 
 .section-heading h2 {
-    font-size: 38px;
-    margin-bottom: 10px;
+    font-size: 34px;
+    margin-bottom: 12px;
 }
 
 .section-heading h2 span {
-    color: var(--cyan);
+    color: var(--blue);
 }
 
 .section-heading p {
@@ -374,7 +200,7 @@ section {
 }
 
 .about-content {
-    max-width: 850px;
+    max-width: 800px;
     margin: auto;
     text-align: center;
 }
@@ -384,49 +210,35 @@ section {
     font-size: 17px;
 }
 
-.about-highlight {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 35px;
-    margin-top: 35px;
-}
-
-.highlight-item {
-    color: var(--cyan);
-    font-weight: 800;
-    font-size: 15px;
-}
-
 /* SERVICES */
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .service-card {
     padding: 32px 25px;
-    background: linear-gradient(145deg,#0b203f,#06152c);
-    border: 1px solid rgba(0,170,255,.22);
-    border-radius: 15px;
-    transition: .3s;
+    background: var(--navy-light);
+    border: 1px solid rgba(0,207,255,0.15);
+    border-radius: 12px;
+    transition: 0.3s;
 }
 
 .service-card:hover {
     transform: translateY(-8px);
-    border-color: var(--cyan);
-    box-shadow: 0 10px 35px rgba(0,170,255,.13);
+    border-color: var(--blue);
+    box-shadow: 0 10px 30px rgba(0,207,255,0.08);
 }
 
 .service-icon {
-    font-size: 38px;
-    margin-bottom: 17px;
+    font-size: 35px;
+    margin-bottom: 15px;
 }
 
 .service-card h3 {
-    color: var(--cyan);
+    color: var(--blue);
     margin-bottom: 12px;
     font-size: 20px;
 }
@@ -439,125 +251,40 @@ section {
 /* CONTACT */
 
 .contact {
-    background:
-        radial-gradient(ellipse at center,
-        rgba(0,170,255,.13),transparent 65%),
-        var(--navy-light);
+    background: var(--navy-light);
     text-align: center;
 }
 
 .contact p {
     color: var(--silver);
-    max-width: 650px;
-    margin: 15px auto 30px;
+    margin: 15px auto 28px;
+    max-width: 600px;
 }
 
 /* FOOTER */
 
 footer {
-    padding: 35px 15px;
+    padding: 25px 15px;
     text-align: center;
     color: #94a3b8;
     font-size: 13px;
-    border-top: 1px solid rgba(0,170,255,.25);
+    border-top: 1px solid rgba(0,207,255,0.2);
 }
 
-.footer-brand {
-    color: var(--white);
-    font-size: 19px;
-    font-weight: 900;
-    margin-bottom: 8px;
-}
+/* MOBILE RESPONSIVE */
 
-.footer-brand span {
-    color: var(--blue);
-}
+@media (max-width: 768px) {
 
-/* SPLASH SCREEN */
-
-#splash-screen {
-    position: fixed;
-    inset: 0;
-    background: #030b1b;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 9999;
-    transition: opacity .7s ease,visibility .7s ease;
-}
-
-.splash-brand {
-    text-align: center;
-    animation: logoZoom 1.5s ease;
-}
-
-.splash-brand .brand-symbol {
-    font-size: 85px;
-}
-
-.splash-brand .brand-name {
-    font-size: 36px;
-}
-
-.splash-brand .brand-sub {
-    font-size: 15px;
-}
-
-#splash-screen.hide {
-    opacity: 0;
-    visibility: hidden;
-}
-
-@keyframes logoZoom {
-    from { opacity: 0; transform: scale(.8); }
-    to { opacity: 1; transform: scale(1); }
-}
-
-/* MOBILE */
-
-@media(max-width:950px) {
-    .hero-visual {
-        right: -5%;
-        opacity: .35;
-    }
-
-    .hero-content {
-        max-width: 700px;
-    }
-
-    .service-strip {
-        grid-template-columns: repeat(3,1fr);
-    }
-
-    .strip-item:nth-child(3) {
-        border-right: none;
-    }
-}
-
-@media(max-width:768px) {
     .container {
-        width: 90%;
+        width: 88%;
     }
 
     .navbar {
-        min-height: 75px;
+        min-height: 70px;
     }
 
-    .brand-symbol {
-        font-size: 35px;
-    }
-
-    .brand-name {
+    .logo {
         font-size: 19px;
-    }
-
-    .brand-sub {
-        font-size: 10px;
-        letter-spacing: 3px;
-    }
-
-    .brand-tagline {
-        font-size: 9px;
     }
 
     .menu-btn {
@@ -567,13 +294,13 @@ footer {
     .nav-links {
         display: none;
         position: absolute;
-        top: 75px;
+        top: 70px;
         left: 0;
         width: 100%;
-        background: #081a34;
-        padding: 25px;
+        background: var(--navy-light);
+        padding: 20px;
         flex-direction: column;
-        gap: 23px;
+        gap: 20px;
         border-bottom: 1px solid var(--blue);
     }
 
@@ -582,54 +309,28 @@ footer {
     }
 
     .hero {
-        min-height: 580px;
+        min-height: 560px;
     }
 
     .hero-content {
-        padding: 80px 0;
-    }
-
-    .hero-visual {
-        width: 220px;
-        height: 220px;
-        right: -45px;
-        top: 65%;
-        opacity: .2;
-    }
-
-    .digital-globe {
-        width: 190px;
-        height: 190px;
-    }
-
-    .globe-inner {
-        font-size: 65px;
-    }
-
-    .orbit {
-        width: 230px;
-        height: 80px;
+        padding: 70px 0;
     }
 
     .hero h1 {
-        font-size: 43px;
+        font-size: 39px;
     }
 
     .hero p {
         font-size: 15px;
     }
 
-    .service-strip {
-        grid-template-columns: repeat(2,1fr);
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
     }
 
-    .strip-item:nth-child(2),
-    .strip-item:nth-child(4) {
-        border-right: none;
-    }
-
-    .strip-item:nth-child(3) {
-        border-right: 1px solid rgba(0,170,255,.4);
+    .btn-outline {
+        margin: 12px 0 0;
     }
 
     section {
@@ -637,343 +338,259 @@ footer {
     }
 
     .section-heading h2 {
-        font-size: 30px;
+        font-size: 29px;
     }
 
     .services-grid {
         grid-template-columns: 1fr;
     }
 
-    .buttons {
-        gap: 12px;
-    }
-
-    .btn {
-        padding: 12px 20px;
-        font-size: 14px;
+    .service-card {
+        padding: 27px 22px;
     }
 }
 
-@media(max-width:380px) {
-    .brand-name {
+@media (max-width: 380px) {
+    .logo {
         font-size: 17px;
     }
 
     .hero h1 {
-        font-size: 36px;
-    }
-
-    .brand-symbol {
-        font-size: 30px;
+        font-size: 33px;
     }
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- SPLASH SCREEN -->
-
-<div id="splash-screen">
-    <div class="splash-brand">
-        <div class="brand-symbol">YC</div>
-        <div class="brand-text">
-            <div class="brand-name">YUVA <span>CORE</span></div>
-            <div class="brand-sub">TECH SOLUTION</div>
-            <div class="brand-tagline">Innovate, Build, Grow</div>
-        </div>
-    </div>
-</div>
-
-<!-- HEADER -->
-
 <header>
-<nav class="navbar container">
+    <nav class="navbar container">
 
-    <a href="#home" class="brand">
-        <div class="brand-symbol">YC</div>
-        <div class="brand-text">
-            <div class="brand-name">YUVA <span>CORE</span></div>
-            <div class="brand-sub">TECH SOLUTION</div>
-            <div class="brand-tagline">Innovate, Build, Grow</div>
-        </div>
-    </a>
+       <a href="#home" class="logo">
+    <span style="background: linear-gradient(135deg, #00D2FF, #0072FF); color: #0A192F; font-weight: 800; padding: 4px 10px; border-radius: 6px; margin-right: 10px; font-size: 1.1rem; letter-spacing: 1px;">YC</span>
+    Yuva Core <span>Tech Solutions</span>
+</a>
 
-    <button class="menu-btn" id="menuBtn"
-    aria-label="Open navigation menu"
-    aria-expanded="false">☰</button>
+        <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+            ☰
+        </button>
 
-    <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact" class="nav-cta">Contact Us</a></li>
-    </ul>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-</nav>
+    </nav>
 </header>
 
 <main>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
-
     <div class="container hero-content">
 
-        <div class="eyebrow">YOUR TRUSTED IT PARTNER</div>
+        <div class="tagline">
+            INNOVATE • BUILD • GROW
+        </div>
 
         <h1>
-            Yuva Core
-            <span>Tech Solution</span>
+            Building The <span>Digital Future</span>
         </h1>
 
-        <div class="hero-slogan">
-            Innovate, Build, Grow
-        </div>
-
         <p>
-            Empowering businesses and individuals with
-            innovative technology solutions for a smarter
-            digital future.
+            Welcome to Yuva Core Tech Solutions. 
+            We create modern digital solutions,
+            innovative websites and technology
+            experiences that help businesses grow.
         </p>
 
-        <div class="buttons">
-            <a href="#services" class="btn">
-                Explore Our Services →
-            </a>
+        <a href="#services" class="btn">
+            Explore Our Services →
+        </a>
 
-            <a href="#contact" class="btn btn-outline">
-                Contact Us →
-            </a>
-        </div>
+        <a href="#contact" class="btn btn-outline">
+            Contact Us
+        </a>
 
     </div>
-
-    <div class="hero-visual">
-        <div class="orbit"></div>
-        <div class="digital-globe">
-            <div class="globe-inner">YC</div>
-        </div>
-    </div>
-
 </section>
-
-<!-- SERVICE STRIP -->
-
-<div class="container">
-<div class="service-strip">
-
-    <div class="strip-item">
-        <span class="strip-icon">⌨</span>
-        Software Development
-    </div>
-
-    <div class="strip-item">
-        <span class="strip-icon">🌐</span>
-        Web Development
-    </div>
-
-    <div class="strip-item">
-        <span class="strip-icon">📱</span>
-        Mobile App Development
-    </div>
-
-    <div class="strip-item">
-        <span class="strip-icon">🖥</span>
-        Hardware & IT Support
-    </div>
-
-    <div class="strip-item">
-        <span class="strip-icon">⌘</span>
-        Networking
-    </div>
-
-    <div class="strip-item">
-        <span class="strip-icon">☁</span>
-        Digital Solutions
-    </div>
-
-</div>
-</div>
-
-<!-- ABOUT -->
 
 <section class="about" id="about">
-<div class="container">
+    <div class="container">
 
-    <div class="section-heading">
-        <h2>About <span>Yuva Core</span></h2>
-        <p>Technology with a vision for tomorrow.</p>
-    </div>
-
-    <div class="about-content">
-        <p>
-            Yuva Core Tech Solution is focused on delivering
-            modern technology and digital solutions for
-            individuals and businesses. Our vision is to
-            combine creativity, technology and innovation
-            to build a smarter digital future.
-        </p>
-
-        <div class="about-highlight">
-            <div class="highlight-item">✦ Innovation</div>
-            <div class="highlight-item">✦ Quality</div>
-            <div class="highlight-item">✦ Reliability</div>
-            <div class="highlight-item">✦ Growth</div>
+        <div class="section-heading">
+            <h2>About <span>Us</span></h2>
+            <p>Technology with a vision for tomorrow.</p>
         </div>
+
+        <div class="about-content">
+            <p>
+                Yuva Core Tech Services Tech Services is focused on
+                delivering modern digital solutions
+                for individuals and businesses.
+                Our vision is to combine creativity,
+                technology and innovation to build
+                a better digital future.
+            </p>
+        </div>
+
     </div>
-
-</div>
 </section>
-
-<!-- SERVICES -->
 
 <section id="services">
-<div class="container">
+    <div class="container">
 
-    <div class="section-heading">
-        <h2>Our <span>Services</span></h2>
-        <p>Smart solutions for a digital world.</p>
+        <div class="section-heading">
+            <h2>Our <span>Services</span></h2>
+            <p>Smart solutions for a digital world.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>
+                    Modern, responsive and professional
+                    websites for businesses and brands.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>IT Solutions</h3>
+                <p>
+                    Technology solutions designed to
+                    improve business operations.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Digital Solutions</h3>
+                <p>
+                    Creative digital experiences
+                    to help businesses grow online.
+                </p>
+            </div>
+<div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>App Development</h3>
+                    <p>
+                        Custom Android and iOS mobile applications built for performance and scalability.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>
+                        Intuitive and user-friendly interface designs that enhance customer engagement.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Digital Marketing & SEO</h3>
+                    <p>
+                        Data-driven marketing and search optimization to boost online visibility.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3>E-Commerce Solutions</h3>
+                    <p>
+                        Complete online store development with secure payment gateway integration.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Website Maintenance & Support</h3>
+                    <p>
+                        Reliable technical support, security updates, and performance optimization.
+                    </p>
+                </div>
     </div>
 
-    <div class="services-grid">
-
-        <div class="service-card">
-    <div class="service-icon">🌐</div>
-    <h3>Web Development</h3>
-    <p>Modern, responsive and professional websites for businesses, brands and online stores.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">💻</div>
-    <h3>Software Development</h3>
-    <p>Custom business software, billing systems and management solutions.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">📱</div>
-    <h3>Mobile App Development</h3>
-    <p>Modern Android applications and mobile solutions for businesses.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">🖥️</div>
-    <h3>Hardware & IT Support</h3>
-    <p>Computer repair, laptop servicing, maintenance and technical support.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">🔗</div>
-    <h3>Networking Solutions</h3>
-    <p>Network installation, Wi-Fi setup, server configuration and maintenance.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">🛡️</div>
-    <h3>Cyber Security</h3>
-    <p>Security assessment, data protection and digital security solutions.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">☁️</div>
-    <h3>Cloud Solutions</h3>
-    <p>Cloud hosting, data backup and cloud infrastructure solutions.</p>
-</div>
-
-<div class="service-card">
-    <div class="service-icon">🚀</div>
-    <h3>Digital Solutions</h3>
-    <p>Business automation, digital transformation and technology consulting.</p>
-</div>
+    </div>
 </section>
+<section id="projects" style="padding: 60px 20px;">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Our <span>Demo Projects</span></h2>
+                <p>Explore sample websites built by Yuva Core Tech Solutions.</p>
+            </div>
 
-<!-- CONTACT -->
-
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+                <div style="background: rgba(30, 41, 59, 0.8); padding: 25px; border-radius: 12px; border: 1px solid #334155;">
+                    <h3 style="color: #38bdf8; margin-bottom: 10px;">Malabar Spice Kitchen</h3>
+                    <p style="color: #cbd5e1; font-size: 0.95rem; margin-bottom: 20px;">
+                        A responsive restaurant & cafe website featuring digital menu cards, pricing, and location details.
+                    </p>
+                    <a href="restaurant-demo.html" target="_blank" class="btn">View Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
 <section class="contact" id="contact">
-<div class="container">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Let's <span>Connect</span></h2>
+                    <p>Have an idea? Let's build something great.</p>
+                </div>
 
-    <div class="section-heading">
-        <h2>Let's <span>Connect</span></h2>
-        <p>Have an idea? Let's build something great.</p>
-    </div>
+                <p>
+                    Connect with Yuva Core Tech Solutions and take your first step towards a better digital future.
+                </p>
 
-    <p>
-        Connect with Yuva Core Tech Solution and
-        take your first step towards a smarter
-        digital future.
-    </p>
+                <div style="margin: 25px 0; display: flex; flex-direction: column; gap: 12px; align-items: center; font-size: 1.05rem;">
+                    <div>📍 <strong>Location:</strong> Kottayam, Kerala</div>
+                    <div>📞 <strong>Phone:</strong> <a href="tel:+918136895599" style="color: #00D2FF; text-decoration: none;">+91 81368 95599</a></div>
+                    <div>✉️ <strong>Email:</strong> <a href="mailto:adarshktm211@gmail.com" style="color: #00D2FF; text-decoration: none;">adarshktm211@gmail.com</a></div>
+                </div>
 
-    <a href="mailto:info@yuvacore.com" class="btn">
-        Contact Us →
-    </a>
+                <div style="margin-bottom: 25px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://wa.me/qr/W4X75QFTVZAIG1" target="_blank" class="btn" style="background: linear-gradient(135deg, #25D366, #128C7E); color: #ffffff; border: none;">💬 Chat on WhatsApp</a>
+                    <a href="tel:+918136895599" class="btn">📞 Call Now</a>
+                </div>
 
-</div>
-</section>
+                <a href="#home" class="btn">Back to Home ↑</a>
+            </div>
+        </section>
 
 </main>
 
-<!-- FOOTER -->
-
 <footer>
-    <div class="footer-brand">
-        YUVA <span>CORE</span> TECH SOLUTION
-    </div>
-
-    <p>Innovate, Build, Grow</p>
-
-    <p>
-        © 2026 Yuva Core Tech Solution.
-        All Rights Reserved.
-    </p>
+    © 2026 Yuva Core Tech Solutions  .
+    All Rights Reserved.
+    <br>
+    Innovate • Build • Grow
 </footer>
 
-<!-- JAVASCRIPT -->
-
 <script>
-
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", function() {
-
     const isOpen = navLinks.classList.toggle("active");
 
     menuBtn.textContent = isOpen ? "✕" : "☰";
-
     menuBtn.setAttribute("aria-expanded", isOpen);
-
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-
+document.querySelectorAll(".navLinks a").forEach(link => {
     link.addEventListener("click", () => {
-
         navLinks.classList.remove("active");
-
         menuBtn.textContent = "☰";
-
         menuBtn.setAttribute("aria-expanded", "false");
-
     });
-
 });
-
-window.addEventListener("load", () => {
-
-    setTimeout(() => {
-
-        const splash = document.getElementById("splash-screen");
-
-        if (splash) {
-            splash.classList.add("hide");
-        }
-
-    }, 1800);
-
-});
-
 </script>
 
 </body>
