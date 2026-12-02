@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartZone Mobiles & Gadgets | Demo by Yuva Core</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        /* Header */
+        header {
+            background-color: #0f172a;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: #cbd5e1;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn {
+            background-color: #0284c7;
+            color: white;
+            padding: 12px 26px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: #0369a1;
+        }
+
+        /* Section Common */
+        .section {
+            padding: 60px 8%;
+            max-width: 1150px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 1.9rem;
+            margin-bottom: 35px;
+            color: #0f172a;
+        }
+
+        /* Products Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            border-top: 4px solid #0284c7;
+        }
+        .badge {
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+        .price {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #0284c7;
+            margin: 12px 0;
+        }
+
+        /* Services Box */
+        .service-banner {
+            background-color: #e2e8f0;
+            padding: 40px 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .service-banner h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background-color: #0f172a;
+            color: white;
+            padding: 40px 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .contact-box p {
+            margin: 8px 0;
+        }
+        .whatsapp-btn {
+            background-color: #16a34a;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #020617;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+        footer span {
+            color: #38bdf8;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SmartZone Mobiles</div>
+        <nav>
+            <a href="#deals">Latest Phones</a>
+            <a href="#service">Repair & Service</a>
+            <a href="#contact">Store Location</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Latest Smartphones, Gadgets & Express Repair</h1>
+        <p>Best exchange offers, 0% down payment EMI options, and genuine spare parts at our Kottayam showroom.</p>
+        <a href="#deals" class="btn">View Today's Offers</a>
+    </section>
+
+    <section id="deals" class="section">
+        <h2 class="section-title">Featured Smartphones & Accessories</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="badge">5G Best Seller</span>
+                <h3>OnePlus Nord Series 5G</h3>
+                <p>8GB RAM | 128GB Storage | 80W SuperVOOC Fast Charging | AMOLED Display</p>
+                <div class="price">₹24,999 <small style="color:#64748b; font-weight:normal;">(EMI Available)</small></div>
+            </div>
+            <div class="card">
+                <span class="badge">Flagship Deal</span>
+                <h3>Apple iPhone 16 (128GB)</h3>
+                <p>A18 Chip | Advanced Dual-Camera System | Official Apple Warranty</p>
+                <div class="price">₹74,900 <small style="color:#64748b; font-weight:normal;">(Exchange Bonus)</small></div>
+            </div>
+            <div class="card">
+                <span class="badge">Budget Champion</span>
+                <h3>Samsung Galaxy M-Series 5G</h3>
+                <p>6000mAh Battery | 50MP Triple Camera | 120Hz sAMOLED Screen</p>
+                <div class="price">₹14,499 <small style="color:#64748b; font-weight:normal;">(Free Charger)</small></div>
+            </div>
+            <div class="card">
+                <span class="badge">Accessories</span>
+                <h3>Smartwatches & TWS Earbuds</h3>
+                <p>Noise, boAt, Realme & Apple accessories with instant replacement warranty.</p>
+                <div class="price">Starts at ₹999</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service" class="section" style="padding-top: 0;">
+        <div class="service-banner">
+            <h2>Same-Day Mobile Chip-Level Service</h2>
+            <p>Display replacement, battery change, charging port repair, and software flashing within 2 hours.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="contact-box">
+            <h2>Visit Our Ground Floor Showroom</h2>
+            <p><strong>Address:</strong> Ground Floor, City Centre Arcade, K.K. Road, Kottayam</p>
+            <p><strong>Store Timing:</strong> 9:30 AM – 9:30 PM (Sunday Open)</p>
+            <p><strong>Enquiries:</strong> +91 98765 43210</p>
+            <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SmartZone Mobiles & Gadgets. All Rights Reserved.</p>
+        <p>Website Designed & Developed by <span>Yuva Core Tech Solutions</span></p>
+    </footer>
+
+</body>
+</html>
